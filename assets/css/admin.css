@@ -1,0 +1,26 @@
+.ss-shipping-meta-box .ss-shipping-actions {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.ss-shipping-meta-box .ss-shipping-rates {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.ss-shipping-meta-box .ss-shipping-status {
+	min-height: 1.2em;
+}
+
+.ss-shipping-shipments-table {
+	margin-top: 16px;
+}
+
+.ss-shipment-events ul {
+	margin: 0;
+	padding-left: 18px;
+}

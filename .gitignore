@@ -1,0 +1,6 @@
+/vendor/
+/node_modules/
+/_reference/wc-shipstation-extracted/
+*.log
+.DS_Store
+composer.lock
